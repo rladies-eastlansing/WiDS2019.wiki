@@ -1,4 +1,5 @@
-# Agenda
+![](https://drive.google.com/uc?export=view&id=1n4zNuguucXDHFBj9c_YtWu_F9aSgNZw7)
+# 2019 WiDS EL @MSU Agenda
 ## Keynote Speakers
 
 ### [**Robin Buell**](https://buell-lab.github.io/)

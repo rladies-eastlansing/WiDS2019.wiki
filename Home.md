@@ -1,5 +1,5 @@
 ![](https://drive.google.com/uc?export=view&id=1n4zNuguucXDHFBj9c_YtWu_F9aSgNZw7)
-# Welcome to WiDS East Lansing @MSU 2019
+# Welcome to WiDS EL @MSU 2019
 
 
 ## About
@@ -14,27 +14,36 @@
 *Lunch provided for registered attendees only.*
 
 ## Agenda
-**Keynote Speaker**: [**Robin Buell**](https://buell-lab.github.io/), Plant Biology, College of Natural Sciences.
+### Keynotes
+[**Robin Buell**](https://buell-lab.github.io/), Plant Biology, College of Natural Sciences.
 
-<img align="left" src="https://msutoday.msu.edu/_/img/assets/2008/c-robin-buell.jpg" height=100px>
+<img align="left" src="https://msutoday.msu.edu/_/img/assets/2008/c-robin-buell.jpg" height=75px>
+
+[**Jenny Bryan**](https://jennybryan.org), _virtually from_ University of British Columbia, Canada
+
+<img align="right" src="https://d33wubrfki0l68.cloudfront.net/81279bfb804fd9d905e61628c038c216ab2e6859/f8286/img/blog-images/2017-12-08-rprofile-jenny-bryan/jenny_bryan_lowres.jpg" height=75px>
 
 
-***
+### Technical Vision Talks
+- Liz Munch (CMSE)
+- Paula Winke (Linguistics)
+- Julie Winkler (Geography)
 
-**Technical Vision Talks**: Liz Munch (CMSE), Paula Winke (Linguistics), Julie Winkler (Geography)
+### Career Panel
+- Angela Wilson (Chemistry)
+- Ashley Shade (MMG)
+- Yue Qi (EGR)
+- Sonja Fritzsche (LingLang)
 
-**Career Panel**: Angela Wilson (Chemistry), Ashley Shade (MMG), Yue Qi (EGR), Sonja Fritzsche (LingLang)
-
-**Lightning Talks & Poster Session**: TBD
+### Lightning Talks & Poster Session
+TBD
 
 ***
 
 ## Sponsors
-<img src="https://yt3.ggpht.com/a-/AAuE7mCnpXp958XsF2llIv4petatRpeNNXMeBo__kg=s900-mo-c-c0xffffffff-rj-k-no" height=300px> <img src="https://pbs.twimg.com/profile_images/1044622456349229062/vD7QG8kf_400x400.jpg" height=275px>
-
-<img src="http://www.michiganbusinessnetwork.com/hs-fs/hubfs/broad.png?width=191&height=97&name=broad.png" height=250px> <img src="https://bit.ly/2Ckr07f" height=250px>
-
-<img src="https://www.egr.msu.edu/~polanco2/Images/CMSE-bigger.png" height=250px>
+<img src="https://yt3.ggpht.com/a-/AAuE7mCnpXp958XsF2llIv4petatRpeNNXMeBo__kg=s900-mo-c-c0xffffffff-rj-k-no" height=150px> <img src="https://pbs.twimg.com/profile_images/1044622456349229062/vD7QG8kf_400x400.jpg" height=150px>
+<img src="http://www.michiganbusinessnetwork.com/hs-fs/hubfs/broad.png?width=191&height=97&name=broad.png" height=100px> <img src="https://bit.ly/2Ckr07f" height=100px>
+<img src="https://www.egr.msu.edu/~polanco2/Images/CMSE-bigger.png" height=100px>
 
 
 ## Info

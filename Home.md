@@ -13,7 +13,7 @@
 
 *Lunch provided for registered attendees only.*
 
-## Agenda
+## [Agenda](https://github.com/rladies-eastlansing/WiDS2019/wiki/Agenda)
 ### Keynotes
 <img align="left" src="https://msutoday.msu.edu/_/img/assets/2008/c-robin-buell.jpg" height=75px>
 <img align="left" src="https://d33wubrfki0l68.cloudfront.net/81279bfb804fd9d905e61628c038c216ab2e6859/f8286/img/blog-images/2017-12-08-rprofile-jenny-bryan/jenny_bryan_lowres.jpg" height=75px>
@@ -38,7 +38,7 @@ TBD
 
 ***
 
-## Sponsors
+## [Sponsors](https://github.com/rladies-eastlansing/WiDS2019/wiki/Sponsors)
 <img src="https://yt3.ggpht.com/a-/AAuE7mCnpXp958XsF2llIv4petatRpeNNXMeBo__kg=s900-mo-c-c0xffffffff-rj-k-no" height=150px> <img src="https://pbs.twimg.com/profile_images/1044622456349229062/vD7QG8kf_400x400.jpg" height=150px>
 <img src="http://www.michiganbusinessnetwork.com/hs-fs/hubfs/broad.png?width=191&height=97&name=broad.png" height=100px> <img src="https://bit.ly/2Ckr07f" height=100px>
 <img src="https://www.egr.msu.edu/~polanco2/Images/CMSE-bigger.png" height=100px>

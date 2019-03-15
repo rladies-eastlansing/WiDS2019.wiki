@@ -1,3 +1,5 @@
+![](https://drive.google.com/uc?export=view&id=1n4zNuguucXDHFBj9c_YtWu_F9aSgNZw7)
+
 # Poster & Lightning Talk Guidelines
 Proposals are allowed for either:
 - Poster Presentation only,

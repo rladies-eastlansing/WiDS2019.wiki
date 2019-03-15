@@ -39,10 +39,11 @@ TBD
 ***
 
 ## [Sponsors](https://github.com/rladies-eastlansing/WiDS2019/wiki/Sponsors)
-<img src="https://yt3.ggpht.com/a-/AAuE7mCnpXp958XsF2llIv4petatRpeNNXMeBo__kg=s900-mo-c-c0xffffffff-rj-k-no" height=150px> <img src="https://pbs.twimg.com/profile_images/1119786377/BEACON_Logo_May_2010.png" height=150px>
-<img src="https://pbs.twimg.com/profile_images/1044622456349229062/vD7QG8kf_400x400.jpg" height=125px>
-<img src="http://www.michiganbusinessnetwork.com/hs-fs/hubfs/broad.png?width=191&height=97&name=broad.png" height=100px> <img src="https://bit.ly/2Ckr07f" height=100px>
-<img src="https://www.egr.msu.edu/~polanco2/Images/CMSE-bigger.png" height=100px>
+<img src="https://yt3.ggpht.com/a-/AAuE7mCnpXp958XsF2llIv4petatRpeNNXMeBo__kg=s900-mo-c-c0xffffffff-rj-k-no" height=100px> <img src="https://pbs.twimg.com/profile_images/1119786377/BEACON_Logo_May_2010.png" height=100px>
+
+<img src="https://pbs.twimg.com/profile_images/1044622456349229062/vD7QG8kf_400x400.jpg" height=100px>
+
+<img src="http://www.michiganbusinessnetwork.com/hs-fs/hubfs/broad.png?width=191&height=97&name=broad.png" height=100px> <img src="https://bit.ly/2Ckr07f" height=100px> <img src="https://www.egr.msu.edu/~polanco2/Images/CMSE-bigger.png" height=100px>
 
 
 ## Info

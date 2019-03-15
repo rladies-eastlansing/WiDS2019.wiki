@@ -1,4 +1,5 @@
-## Sponsors
+![](https://drive.google.com/uc?export=view&id=1n4zNuguucXDHFBj9c_YtWu_F9aSgNZw7)
+## 2019 WiDS EL @MSU Sponsors
 [College of Natural Sciences](https://natsci.msu.edu/)
 
 <img src="https://yt3.ggpht.com/a-/AAuE7mCnpXp958XsF2llIv4petatRpeNNXMeBo__kg=s900-mo-c-c0xffffffff-rj-k-no" height=250px>

@@ -43,12 +43,13 @@ TBD
 
 <img src="https://pbs.twimg.com/profile_images/1044622456349229062/vD7QG8kf_400x400.jpg" height=100px>
 
-<img src="http://www.michiganbusinessnetwork.com/hs-fs/hubfs/broad.png?width=191&height=97&name=broad.png" height=100px> <img src="https://bit.ly/2Ckr07f" height=100px> <img src="https://www.egr.msu.edu/~polanco2/Images/CMSE-bigger.png" height=100px>
+<img src="https://www.egr.msu.edu/~polanco2/Images/CMSE-bigger.png" height=100px> <img src="http://www.michiganbusinessnetwork.com/hs-fs/hubfs/broad.png?width=191&height=97&name=broad.png" height=100px> <img src="https://bit.ly/2Ckr07f" height=100px>
 
 
-## Info
-### Location
-College of Natural Sciences, Michigan State University ([288 Farm Ln, East Lansing, MI 48824](https://maps.msu.edu/interactive/index.php?location=UB8Z))
+## Hosted By [R-Ladies East Lansing](https://rladies-eastlansing.github.io)
+![](https://secure.meetupstatic.com/photos/event/2/8/b/0/600_472210416.jpeg)
 
-### Contact us
-eastlansing@rladies.org | janani@msu.edu | archerc5@msu.edu OR 517-353-5491 (during office hours)
+**Contact us**
+- [R-Ladies East Lansing](//rladies-eastlansing.github.io): [Email](eastlansing@rladies.org) | [Meetup](//meetup.com/rladies-eastlansing) | [Twitter](//twitter.com/RLadiesELansing) | [Slack](https://rladies-eastlansing.slack.com) | [GitHub](//github.com/rladies-eastlansing)
+- [Janani Ravi](//jananiravi.github.io): [Email](janani@msu.edu) | [Twitter](//twitter.com/janani137) | [GitHub](//github.com/jananiravi)
+- [Camille Archer](https://icer.msu.edu/about/directory/archer): [Email](archerc5@msu.edu) | [Twitter](//twitter.com/CamilleArcher5) | [GitHub](//github.com/archerc5)

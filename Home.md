@@ -10,7 +10,7 @@
 - **Where?** College of Natural Sciences, Michigan State University ([288 Farm Ln, East Lansing, MI 48824](https://maps.msu.edu/interactive/index.php?location=UB8Z))
 
 [**REGISTER HERE**](https://goo.gl/forms/vBQansRtMtev5eMt1) to attend, present a poster and/or a lightning talk!
-
+Deadline for poster registration: April 1, 2019.
 *Lunch provided for registered attendees only.*
 
 ## [Agenda](https://github.com/rladies-eastlansing/WiDS2019/wiki/Agenda)

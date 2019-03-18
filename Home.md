@@ -28,10 +28,10 @@
 - Julie Winkler (Geography)
 
 ### Career Panel
-- Angela Wilson (Chemistry)
-- Ashley Shade (MMG)
+- Sonja Fritzsche (German Studies)
 - Yue Qi (EGR)
-- Sonja Fritzsche (LingLang)
+- Ashley Shade (MMG)
+- Angela Wilson (Chemistry)
 
 ### Lightning Talks & Poster Session
 TBD

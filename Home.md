@@ -14,8 +14,8 @@
 
 Deadline for poster registration: **April 1, 2019**.
 
-## [Agenda](https://github.com/rladies-eastlansing/WiDS2019/wiki/Agenda)
-[Confirmed Speakers](https://github.com/rladies-eastlansing/WiDS2019/wiki/Confirmed-Speakers)
+## [Confirmed Speakers](https://github.com/rladies-eastlansing/WiDS2019/wiki/Confirmed-Speakers)
+[**Agenda**](https://github.com/rladies-eastlansing/WiDS2019/wiki/Agenda)
 ### Keynotes
 <img align="left" src="https://msutoday.msu.edu/_/img/assets/2008/c-robin-buell.jpg" height=75px>
 <img align="left" src="https://d33wubrfki0l68.cloudfront.net/81279bfb804fd9d905e61628c038c216ab2e6859/f8286/img/blog-images/2017-12-08-rprofile-jenny-bryan/jenny_bryan_lowres.jpg" height=75px>

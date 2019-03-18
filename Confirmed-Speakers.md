@@ -14,32 +14,9 @@ _virtually from_ University of British Columbia, Canada
 <img align="right" src="https://d33wubrfki0l68.cloudfront.net/81279bfb804fd9d905e61628c038c216ab2e6859/f8286/img/blog-images/2017-12-08-rprofile-jenny-bryan/jenny_bryan_lowres.jpg" height=300px>
 
 
-Jenny Bryan is part of Hadley Wickham’s team at RStudio. They develop open source packages to make data science faster, easier and more fun. If that sounds intriguing, <tidyverse.org> is a great place to learn more.
+Jenny Bryan (twitter, GitHub) is a Software Engineer at RStudio, working on the team lead by Hadley Wickham. This team brings you the popular set of packages known as the Tidyverse, as well as a set of low-level infrastructure packages. She is on leave from being an Associate Professor of Statistics at the University of British Columbia. Jenny has an undergraduate degree in Economics and German Literature from Yale University and earned her PhD in Biostatistics at UC Berkeley.
 
-**Education**
-
-- University of California, Berkeley | 
-Ph.D. and M.A. in Biostatistics under Mark van der Laan in 2001
-- Yale University | B.A. in Economics and German in 1992
-
-**Employment**
-RStudio
-- Software engineer, January 2017 - present
-
-University of British Columbia, Vancouver
-- (Founding) Academic Director, Master of Data Science Program, 2016
-- Adjunct professor, appointment in process as of July 2018
-- Associate Professor of Statistics (with tenure), July 2009 - June 2018
-- Assistant Professor of Statistics, July 2001 - June 2009 
-
-University of California, Berkeley, & California Office of AIDS
-- Various teaching and research assistantships, 1996 - 2001
-- Boston Consulting Group, Boston office | Associate 1992-1994
-
-**Service**
-- R Foundation | Ordinary Member, 2016 - present
-- rOpenSci | Leadership committee, 2014 - present 
-- BioConductor | Scientific Advisory Board, 2018 - present
+Jenny has been using and teaching R (or S!) for 20 years, most recently in STAT 545 and Software Carpentry. Other aspects of her R life include ordinary membership in the R Foundation, work with rOpenSci, development/maintenance of R packages (such as readxl), and leading the curriculum development for UBC's Master of Data Science.
 
 [Twitter](//twitter.com/jennybryan) | [GitHub](//github.com/jennybc) | [Webpage](jennybryan.org) | [Email](jenny@rstudio.com) | [Impactstory](https://profiles.impactstory.org/u/0000-0002-6983-2759) | [Google Scholar](https://scholar.google.ca/citations?user=nphhZysAAAAJ&hl=en)
 
@@ -60,7 +37,7 @@ University of California, Berkeley, & California Office of AIDS
 
 ### [Yue Qi]() (EGR)
 
-### [Sonja Fritzsche](http://linglang.msu.edu/people/faculty/fritzsche/) (Linguistics)
+### [Sonja Fritzsche](http://linglang.msu.edu/people/faculty/fritzsche/) (German Studies)
 
 ***
 

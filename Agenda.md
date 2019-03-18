@@ -12,5 +12,5 @@ Time | Event | [Confirmed Speakers](https://github.com/rladies-eastlansing/WiDS2
 15:00 | Lightning talks | TBD
 15:30 | --- Coffee Break & Networking ---
 15:40 | Panel: Women in Data Science | Sonja Fritzsche, Yue Qi, Ashley Shade, Angela Wilson
-16:20 | Keynote #2 | Jenny Bryan, UBC
+16:20 | Keynote #2 | Jenny Bryan, UBC (virtual)
 16:50 | Closing Remarks | RLEL Organizers (Janani Ravi, Camille Archer)

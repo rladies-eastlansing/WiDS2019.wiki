@@ -31,7 +31,7 @@ Deadline for poster registration: **April 1, 2019**.
 
 ### Career Panel
 - Sonja Fritzsche (German Studies)
-- Yue Qi (Chemical Engineering and Material Sciences)
+- Yue Qi (Chemical Engineering and Material Science)
 - Ashley Shade (Microbiology and Molecular Genetics)
 - Angela Wilson (Chemistry)
 

@@ -24,7 +24,7 @@ Jenny has been using and teaching R (or S!) for 20 years, most recently in [STAT
 ***
 
 ## Technical Vision Talks
-### [Liz Munch](http://elizabethmunch.com/) (CMSE)
+### [Liz Munch](http://elizabethmunch.com/) (Computational Mathematics, Science and Engineering)
 
 ### [Paula Winke](http://linglang.msu.edu/people/faculty/paula-winke/) (Linguistics)
 
@@ -34,9 +34,9 @@ Jenny has been using and teaching R (or S!) for 20 years, most recently in [STAT
 
 ### [Angela Wilson](https://www.chemistry.msu.edu/faculty-research/faculty-members/angela-k-wilson/) (Chemistry)
 
-### [Ashley Shade](https://mmg.natsci.msu.edu/people/faculty/shade-ashley/) (MMG)
+### [Ashley Shade](https://mmg.natsci.msu.edu/people/faculty/shade-ashley/) (Microbiology and Molecular Genetics)
 
-### [Yue Qi](https://www.egr.msu.edu/people/profile/yueqi) (CHEMS)
+### [Yue Qi](https://www.egr.msu.edu/people/profile/yueqi) (Chemical Engineering and Material Science)
 
 ### [Sonja Fritzsche](http://linglang.msu.edu/people/faculty/fritzsche/) (German Studies)
 

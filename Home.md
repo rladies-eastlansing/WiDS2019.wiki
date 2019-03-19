@@ -25,14 +25,14 @@ Deadline for poster registration: **April 1, 2019**.
 [**Jenny Bryan**](https://jennybryan.org), _virtually from_ University of British Columbia, Canada.
 
 ### Technical Vision Talks
-- Liz Munch (CMSE)
+- Liz Munch (Computational Mathematics, Science and Engineering)
 - Paula Winke (Linguistics)
 - Julie Winkler (Geography)
 
 ### Career Panel
 - Sonja Fritzsche (German Studies)
-- Yue Qi (EGR)
-- Ashley Shade (MMG)
+- Yue Qi (Chemical Engineering and Material Sciences)
+- Ashley Shade (Microbiology and Molecular Genetics)
 - Angela Wilson (Chemistry)
 
 ### Lightning Talks & Poster Session

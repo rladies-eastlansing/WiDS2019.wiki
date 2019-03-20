@@ -3,7 +3,7 @@
 
 
 ## About
-*WiDS East Lansing* is an independent event organized by R-Ladies East Lansing to coincide with the annual Global Women in Data Science (WiDS) Conference held at Stanford University and an estimated 150+ locations worldwide. All genders are invited to attend WiDS regional events, which feature outstanding women and minority genders doing outstanding work.
+*WiDS East Lansing* is an independent event organized by R-Ladies East Lansing to coincide with the annual Global Women in Data Science (WiDS) Conference held at Stanford University and an estimated 150+ locations worldwide. All genders are invited to attend WiDS regional events, which feature outstanding women and gender minorities doing outstanding work.
 
 ## Event Details
 - **When?** April 12, 2019, 1130a–5p

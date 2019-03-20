@@ -3,7 +3,7 @@
 
 
 ## About
-*WiDS East Lansing* is an independent event organized by R-Ladies East Lansing to coincide with the annual Global Women in Data Science (WiDS) Conference held at Stanford University and an estimated 150+ locations worldwide. All genders are invited to attend WiDS regional events, which features outstanding women doing outstanding work.
+*WiDS East Lansing* is an independent event organized by R-Ladies East Lansing to coincide with the annual Global Women in Data Science (WiDS) Conference held at Stanford University and an estimated 150+ locations worldwide. All genders are invited to attend WiDS regional events, which feature outstanding women and minority genders doing outstanding work.
 
 ## Event Details
 - **When?** April 12, 2019, 1130a–5p
@@ -45,7 +45,7 @@ To present, [register here](http://bit.ly/rlel-wids2019) by April 1!
 
 <img src="https://pbs.twimg.com/profile_images/1044622456349229062/vD7QG8kf_400x400.jpg" height=100px>
 
-<img src="https://www.egr.msu.edu/~polanco2/Images/CMSE-bigger.png" height=100px> <img src="http://www.michiganbusinessnetwork.com/hs-fs/hubfs/broad.png?width=191&height=97&name=broad.png" height=100px> <img src="https://bit.ly/2Ckr07f" height=100px>
+<img src="https://www.egr.msu.edu/~polanco2/Images/CMSE-bigger.png" height=100px> <img src="http://www.michiganbusinessnetwork.com/hs-fs/hubfs/broad.png?width=191&height=97&name=broad.png" height=100px> <img src="https://bit.ly/2Ckr07f" height=100px> <img src="https://www.hastac.org/sites/default/files/styles/main/public/upload/images/opportunity/cal_digitalhum_logo_web_662x150_green.png?itok=MgLXwV6b" height=100px>
 
 ***
 

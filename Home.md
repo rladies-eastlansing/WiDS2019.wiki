@@ -54,5 +54,5 @@ To present, [register here](https://goo.gl/forms/GWNMyqxkfv2nOvb82) by April 1!
 
 **Contact us**
 - [R-Ladies East Lansing](//rladies-eastlansing.github.io): [Email](eastlansing@rladies.org) | [Meetup](//meetup.com/rladies-eastlansing) | [Twitter](//twitter.com/RLadiesELansing) | [Slack](https://rladies-eastlansing.slack.com) | [GitHub](//github.com/rladies-eastlansing)
-- [Janani Ravi](//jananiravi.github.io): [Email](janani@msu.edu) | [Twitter](//twitter.com/janani137) | [GitHub](//github.com/jananiravi)
-- [Camille Archer](https://icer.msu.edu/about/directory/archer): [Email](archerc5@msu.edu) | [Twitter](//twitter.com/CamilleArcher5) | [GitHub](//github.com/archerc5)
+- [Janani Ravi](//jananiravi.github.io), [Pathobiology and Diagnostic Investigation](//https://cvm.msu.edu/): [Email](janani@msu.edu) | [Twitter](//twitter.com/janani137) | [GitHub](//github.com/jananiravi)
+- [Camille Archer](https://icer.msu.edu/about/directory/archer), [Institute for Cyber-Enabled Research](//icer.msu.edu): [Email](archerc5@msu.edu) | [Twitter](//twitter.com/CamilleArcher5) | [GitHub](//github.com/archerc5)

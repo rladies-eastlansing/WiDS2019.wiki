@@ -1,5 +1,5 @@
 # Hosted By [R-Ladies East Lansing](https://rladies-eastlansing.github.io)
-![](https://secure.meetupstatic.com/photos/event/2/8/b/0/600_472210416.jpeg)
+<img src="https://secure.meetupstatic.com/photos/event/2/8/b/0/600_472210416.jpeg" height=200px>
 
 ## [Janani Ravi](//jananiravi.github.io)
 <img align="left" src="https://jananiravi.github.io/img/Me_at_work.jpg" height=225px>

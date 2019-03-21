@@ -2,10 +2,9 @@
 ![](https://secure.meetupstatic.com/photos/event/2/8/b/0/600_472210416.jpeg)
 
 ## [Janani Ravi](//jananiravi.github.io)
-
-Founder and Co-Organizer, [R-Ladies East Lansing](//rladies-eastlansing.github.io) <br>
 <img align="left" src="https://jananiravi.github.io/img/Me_at_work.jpg" height=225px>
 
+Founder and Co-Organizer, [R-Ladies East Lansing](//rladies-eastlansing.github.io) <br>
 Sr Research Associate <br>
 [Pathobiology & Diagnostic Investigation](//cvm.msu.edu/pdi) <br>
 [College of Veterinary Medicine](//cvm.msu.edu/) <br>
@@ -25,7 +24,7 @@ Michigan State University <br>
 
 [Email](archerc5@msu.edu) | [Webpage](https://icer.msu.edu/about/directory/archer) | [Twitter](//twitter.com/CamilleArcher5) | [GitHub](//github.com/archerc5)
 
-Camille collaborates with departments and research groups across campus to develop programs and host workshops that enable university researchers to utilize MSU’s high-performance computing resources.
+Camille collaborates with departments and research groups across campus to develop programs and host workshops that enable university researchers to _effectively_ utilize MSU’s high-performance computing resources.
 
 ## Contact us
 - [R-Ladies East Lansing](//rladies-eastlansing.github.io): [Email](eastlansing@rladies.org) | [Meetup](//meetup.com/rladies-eastlansing) | [Twitter](//twitter.com/RLadiesELansing) | [Facebook](//facebook.com/rladies-eastlansing) | [Slack](https://rladies-eastlansing.slack.com) | [GitHub](//github.com/rladies-eastlansing)

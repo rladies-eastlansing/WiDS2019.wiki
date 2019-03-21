@@ -5,7 +5,7 @@
 <img src="https://yt3.ggpht.com/a-/AAuE7mCnpXp958XsF2llIv4petatRpeNNXMeBo__kg=s900-mo-c-c0xffffffff-rj-k-no" height=250px>
 
 [BEACON Center](https://www3.beacon-center.org/)
-
+<img src="https://pbs.twimg.com/profile_images/1119786377/BEACON_Logo_May_2010.png" height=250px>
 
 [Microbiology and Molecular Genetics](https://mmg.natsci.msu.edu/)
 
@@ -24,4 +24,4 @@
 <img src="https://www.egr.msu.edu/~polanco2/Images/CMSE-bigger.png" height=200px>
 
 [Digital Humanities](http://digitalhumanities.msu.edu/)
-
+<img src="https://www.hastac.org/sites/default/files/styles/main/public/upload/images/opportunity/cal_digitalhum_logo_web_662x150_green.png?itok=MgLXwV6b" height=200px>

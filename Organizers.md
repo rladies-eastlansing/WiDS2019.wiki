@@ -28,4 +28,6 @@ Michigan State University <br>
 Camille collaborates with departments and research groups across campus to develop programs and host workshops that enable university researchers to _effectively_ utilize MSU’s high-performance computing resources.
 
 ## Contact us
-- [R-Ladies East Lansing](//rladies-eastlansing.github.io): [Email](eastlansing@rladies.org) | [Meetup](//meetup.com/rladies-eastlansing) | [Twitter](//twitter.com/RLadiesELansing) | [Facebook](//facebook.com/rladies-eastlansing) | [Slack](https://rladies-eastlansing.slack.com) | [GitHub](//github.com/rladies-eastlansing)
+[R-Ladies East Lansing](//rladies-eastlansing.github.io)
+
+[Email](eastlansing@rladies.org) | [Meetup](//meetup.com/rladies-eastlansing) | [Twitter](//twitter.com/RLadiesELansing) | [Facebook](//facebook.com/rladies-eastlansing) | [Slack](https://rladies-eastlansing.slack.com) | [GitHub](//github.com/rladies-eastlansing)

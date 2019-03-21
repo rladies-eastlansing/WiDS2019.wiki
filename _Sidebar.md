@@ -4,7 +4,7 @@
 
 [Confirmed Speakers](https://github.com/rladies-eastlansing/WiDS2019/wiki/Confirmed-Speakers)
 
-[Ext. 🔗 for Registration](https://goo.gl/forms/GWNMyqxkfv2nOvb82)
+[External 🔗 for Registration](https://goo.gl/forms/GWNMyqxkfv2nOvb82)
 
 [Poster & Lightning Talk Guidelines](https://github.com/rladies-eastlansing/WiDS2019/wiki/Poster-and-Lightning-Talk-Guidelines)
 

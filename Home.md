@@ -50,7 +50,7 @@ To present, [register here](https://goo.gl/forms/GWNMyqxkfv2nOvb82) by April 1!
 ***
 
 ## Hosted By [R-Ladies East Lansing](https://rladies-eastlansing.github.io)
-![](https://secure.meetupstatic.com/photos/event/2/8/b/0/600_472210416.jpeg)
+<img src="https://secure.meetupstatic.com/photos/event/2/8/b/0/600_472210416.jpeg" height=350px>
 
 **Contact us**
 - [R-Ladies East Lansing](//rladies-eastlansing.github.io): [Email](eastlansing@rladies.org) | [Meetup](//meetup.com/rladies-eastlansing) | [Twitter](//twitter.com/RLadiesELansing) | [Slack](https://rladies-eastlansing.slack.com) | [GitHub](//github.com/rladies-eastlansing)

@@ -4,7 +4,8 @@
 ## [Janani Ravi](//jananiravi.github.io)
 <img align="left" src="https://jananiravi.github.io/img/Me_at_work.jpg" height=225px>
 
-Founder and Co-Organizer, [R-Ladies East Lansing](//rladies-eastlansing.github.io) <br>
+Founder and Co-Organizer <br>
+[R-Ladies East Lansing](//rladies-eastlansing.github.io) <br>
 Sr Research Associate <br>
 [Pathobiology & Diagnostic Investigation](//cvm.msu.edu/pdi) <br>
 [College of Veterinary Medicine](//cvm.msu.edu/) <br>

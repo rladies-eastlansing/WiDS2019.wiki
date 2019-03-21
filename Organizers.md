@@ -3,10 +3,9 @@
 
 ## [Janani Ravi](//jananiravi.github.io)
 
-Founder and Co-Organizer <br>
-[R-Ladies East Lansing](//rladies-eastlansing.github.io) <br>
+Founder and Co-Organizer, [R-Ladies East Lansing](//rladies-eastlansing.github.io) <br>
 Sr Research Associate <br>
-[Pathobiology and Diagnostic Investigation](//cvm.msu.edu/pdi) <br>
+[Pathobiology & Diagnostic Investigation](//cvm.msu.edu/pdi) <br>
 [College of Veterinary Medicine](//cvm.msu.edu/) <br>
 Michigan State University <br>
 
@@ -14,9 +13,7 @@ Michigan State University <br>
 
 <img align="right" src="https://jananiravi.github.io/img/Me_at_work.jpg" height=250px>
 
-Janani Ravi is a computational biologist working on host-pathogen biology, protein sequence-structure-function relationships, and drug repurposing. She is interested in quantitative biology, likes to code and develop methods, and enjoys being in a collaborative environment addressing interesting biological questions. She also enjoys teaching statistical data analysis and visualization and R programming.
-
-Janani is the founder and co-organizer of [R-Ladies East Lansing](//rladies-eastlansing.github.io), a chapter of [R-Ladies Global](//rladies.org).
+Janani Ravi is a computational biologist working on host-pathogen biology, protein sequence-structure-function relationships, and drug repurposing. She is interested in quantitative biology, likes to code and develop methods, and enjoys being in a collaborative environment addressing interesting biological questions. She also enjoys teaching statistical data analysis and visualization and R programming. Janani is the founder and co-organizer of [R-Ladies East Lansing](//rladies-eastlansing.github.io), a chapter of [R-Ladies Global](//rladies.org).
 
 ## [Camille Archer](https://icer.msu.edu/about/directory/archer)
 <img align="right" src="https://icer.msu.edu/sites/default/files/styles/medium/public/images/people/Camille.jpg?itok=ii3lMFGo" height=300px>

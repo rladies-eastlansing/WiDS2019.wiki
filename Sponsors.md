@@ -15,7 +15,7 @@
 
 <img src="http://www.michiganbusinessnetwork.com/hs-fs/hubfs/broad.png?width=191&height=97&name=broad.png" height=200px>
 
-[Social Sciences and Data Analytics](https://ssda.msu.edu/)
+[Social Science and Data Analytics](https://ssda.msu.edu/)
 
 <img src="https://bit.ly/2Ckr07f" height=200px>
 

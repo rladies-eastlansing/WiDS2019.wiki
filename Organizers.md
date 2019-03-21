@@ -4,14 +4,14 @@
 ## [Janani Ravi](//jananiravi.github.io)
 
 Founder and Co-Organizer, [R-Ladies East Lansing](//rladies-eastlansing.github.io) <br>
+<img align="left" src="https://jananiravi.github.io/img/Me_at_work.jpg" height=225px>
+
 Sr Research Associate <br>
 [Pathobiology & Diagnostic Investigation](//cvm.msu.edu/pdi) <br>
 [College of Veterinary Medicine](//cvm.msu.edu/) <br>
 Michigan State University <br>
 
 [Email](janani@msu.edu) | [Webpage](//jananiravi.github.io) | [Twitter](//twitter.com/janani137) | [GitHub](//github.com/jananiravi)
-
-<img align="right" src="https://jananiravi.github.io/img/Me_at_work.jpg" height=250px>
 
 Janani Ravi is a computational biologist working on host-pathogen biology, protein sequence-structure-function relationships, and drug repurposing. She is interested in quantitative biology, likes to code and develop methods, and enjoys being in a collaborative environment addressing interesting biological questions. She also enjoys teaching statistical data analysis and visualization and R programming. Janani is the founder and co-organizer of [R-Ladies East Lansing](//rladies-eastlansing.github.io), a chapter of [R-Ladies Global](//rladies.org).
 

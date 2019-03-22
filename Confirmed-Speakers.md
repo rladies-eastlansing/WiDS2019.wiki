@@ -27,7 +27,7 @@ Jenny has been using and teaching R (or S!) for 20 years, most recently in [STAT
 
 ***
 
-## Technical Vision Talks
+## Technical Vision Speakers
 ### [Liz Munch](http://elizabethmunch.com/)
 <img align="left" src="https://cmse.msu.edu/sites/_cmse/cache/file/C95E2732-B9D4-BA73-F1A25792F275DD77.jpg" height=250px>
 
@@ -63,7 +63,7 @@ Julie A. Winkler is a Professor in the Department of Geography, Environment and 
 
 ***
 
-## Career Panel
+## Career Panelists
 
 ### [Angela Wilson](https://www.chemistry.msu.edu/faculty-research/faculty-members/angela-k-wilson/)
 <img align="right" src="https://natsci.msu.edu/sites/_natsci/assets/Image/News/2017/2018-08-NatSci%E2%80%99s-Angela-Wilson-named-Michigan-Women%E2%80%99s-Hall-of-Fame-inductee.jpg" height=250px>

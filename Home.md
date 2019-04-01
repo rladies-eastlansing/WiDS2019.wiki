@@ -12,7 +12,7 @@
 [**REGISTER HERE**](https://goo.gl/forms/vBQansRtMtev5eMt1) to attend, present a poster and/or a lightning talk!
 *Lunch provided for registered attendees only.*
 
-Deadline for poster registration: **April 1, 2019**.
+Deadline for poster registration: **April 5, 2019**.
 
 ## [Confirmed Speakers](https://github.com/rladies-eastlansing/WiDS2019/wiki/Confirmed-Speakers)
 [**Agenda**](https://github.com/rladies-eastlansing/WiDS2019/wiki/Agenda)

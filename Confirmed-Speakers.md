@@ -1,5 +1,7 @@
 ![](https://drive.google.com/uc?export=view&id=1n4zNuguucXDHFBj9c_YtWu_F9aSgNZw7)
-# 2019 WiDS EL @MSU Agenda
+# 2019 WiDS EL @MSU Confirmed Speakers
+Click [here](https://github.com/rladies-eastlansing/WiDS2019/wiki/Agenda) for the WiDSEL2019 Agenda.
+
 ## Keynote Speakers
 
 ### [**Robin Buell**](https://buell-lab.github.io/)

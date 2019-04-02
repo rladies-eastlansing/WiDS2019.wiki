@@ -42,18 +42,9 @@ Michigan State University <br>
 
 Liz Munch received her PhD from the Department of Mathematics at Duke University in May 2013. Prior to joining the faculty of Michigan State University, she was an Assistant Professor in the Department of Mathematics and Statistics at the University at Albany - SUNY, and a Postdoctoral Fellow at the Institute for Mathematics and its Applications at the University of Minnesota for the 2013-2014 thematic year on applications of topology. She also holds a Master of Arts in Mathematics from Duke University, a Bachelor of Science in Mathematics from the University of Rochester, and a Bachelor of Music in Harp Performance from the Eastman School of Music.
 
-### [Paula Winke](http://linglang.msu.edu/people/faculty/paula-winke/)
-<img align="right" src="https://msutoday.msu.edu/_/img/assets/2011/paula-winke.jpg" height=200px>
-
-Associate Professor <br>
-Department of Linguistics and Languages <br>
-College of Arts and Letters <br>
-Michigan State University <br>
-[Email](winke@msu.edu) | [Webpage](https://www.msu.edu/~winke/)
-
 
 ### [Julie Winkler](https://msu.edu/~winkler/)
-<img align="left" src="https://camo.githubusercontent.com/92978da1d78736e19991fb03c01306503c8e645f/68747470733a2f2f64726976652e676f6f676c652e636f6d2f75633f6578706f72743d766965772669643d3156506a595168384962444f59677a765a2d6a57376a48446273324538782d5459" height=250px>
+<img align="right" src="https://camo.githubusercontent.com/92978da1d78736e19991fb03c01306503c8e645f/68747470733a2f2f64726976652e676f6f676c652e636f6d2f75633f6578706f72743d766965772669643d3156506a595168384962444f59677a765a2d6a57376a48446273324538782d5459" height=250px>
 
 Professor <br>
 Department of Geography, Environment and Spatial Sciences <br>

@@ -10,7 +10,7 @@ Time | Event | [Confirmed Speakers](https://github.com/rladies-eastlansing/WiDS2
 12:00 | LUNCH & Poster Session | 
 13:00 | Keynote #1 | Robin Buell, MSU
 13:30 | Lightning talks | TBD
-14:00 | Technical Vision Talks | Liz Munch (CMSE) <br> Paula Winke (Linguistics) <br> Julie Winkler (Geography)
+14:00 | Technical Vision Talks | Liz Munch (CMSE) <br> Julie Winkler (Geography)
 15:00 | --- Coffee Break & Networking ---
 15:15 | Panel: Women in Data Science | Sonja Fritzsche (German Studies) <br> Yue Qi (CHEMS) <br> Ashley Shade (MMG) <br> Angela Wilson (Chemistry)
 16:00 | Keynote #2 | Jenny Bryan, UBC (virtual)

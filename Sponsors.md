@@ -1,9 +1,10 @@
 ![](https://drive.google.com/uc?export=view&id=1n4zNuguucXDHFBj9c_YtWu_F9aSgNZw7)
 ## 2019 WiDS EL @MSU Sponsors
+
 [Computational Mathematics Sciences and Engineering](https://cmse.msu.edu/)
 
 <img src="https://www.egr.msu.edu/~polanco2/Images/CMSE-bigger.png" height=250px>
-
+<br> <br>
 
 [College of Natural Sciences](https://natsci.msu.edu/)
 

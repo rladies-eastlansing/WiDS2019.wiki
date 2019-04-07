@@ -6,10 +6,10 @@ Time | Event | [Confirmed Speakers](https://github.com/rladies-eastlansing/WiDS2
 11:15 | Doors Open, Registration, Coffee | 
 11:30 | Welcome, Overview of RLEL & Data Science in MSU | RLEL Organizers <br> ~ Janani Ravi (PDI, CVM) <br> ~ Camille Archer (ICER)
 11:35 | WiDS Stanford Introductory Video | WiDS, Stanford
-11:40 | Lightning Talks | TBD
+11:40 | Lightning Talks | Anna Yannakopoulous (CMSE) <br> Melissa Dale (CSE) <br> Morgan Oneka (CMB, UMich)
 12:00 | LUNCH & Poster Session | 
 13:00 | Keynote #1 | Robin Buell, MSU
-13:30 | Lightning talks | TBD
+13:30 | Lightning talks | 
 14:30 | Technical Vision Talks | Liz Munch (CMSE) <br> Julie Winkler (Geography)
 15:00 | --- Coffee Break & Networking ---
 15:15 | Panel: Women in Data Science | Sonja Fritzsche (German Studies) <br> Yue Qi (CHEMS) <br> Ashley Shade (MMG) <br> Angela Wilson (Chemistry)

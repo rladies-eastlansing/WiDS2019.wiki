@@ -9,7 +9,7 @@ Time | Event | [Confirmed Speakers](https://github.com/rladies-eastlansing/WiDS2
 11:40 | Lightning Talks | Anna Yannakopoulous (CMSE) <br> Melissa Dale (CSE) <br> Morgan Oneka (CMB, UMich)
 12:00 | LUNCH & Poster Session | 
 13:00 | Keynote #1 | Robin Buell, MSU
-13:30 | Lightning talks | 
+13:30 | Lightning talks | Jane Payumo (AgBioResearch) <br> Kayla Johnson (BMB, CMSE) <br> Raka Mandal (Stats & Prob) <br> Sarah Tymochko (CMSE) <br> Morgan Patterson (Anal & Data Sol) <br> Jessie Micallef (Phys & CMSE) <br> Monique Noel (Chem) <br> Fatimah Alshahrani  (Stats & Prob) <br> Nazli Uygun (MQM)
 14:30 | Technical Vision Talks | Liz Munch (CMSE) <br> Julie Winkler (Geography)
 15:00 | --- Coffee Break & Networking ---
 15:15 | Panel: Women in Data Science | Sonja Fritzsche (German Studies) <br> Yue Qi (CHEMS) <br> Ashley Shade (MMG) <br> Angela Wilson (Chemistry)

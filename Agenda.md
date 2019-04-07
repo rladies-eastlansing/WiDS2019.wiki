@@ -5,8 +5,8 @@ Time | Event | [Confirmed Speakers](https://github.com/rladies-eastlansing/WiDS2
 ---- | ---- | ----
 11:15 | Doors Open, Registration, Coffee | 
 11:30 | Welcome, Overview of RLEL & Data Science in MSU | RLEL Organizers <br> ~ Janani Ravi (PDI, CVM) <br> ~ Camille Archer (ICER)
-11:40 | WiDS Stanford Introductory Video | WiDS, Stanford
-11:45 | Lightning Talks | TBD
+11:35 | WiDS Stanford Introductory Video | WiDS, Stanford
+11:40 | Lightning Talks | TBD
 12:00 | LUNCH & Poster Session | 
 13:00 | Keynote #1 | Robin Buell, MSU
 13:30 | Lightning talks | TBD

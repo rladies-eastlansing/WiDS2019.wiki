@@ -1,4 +1,3 @@
-# WiDSEL2019 Career Panel
 ## Panel topics
 ### 1. Training
 Technical and professional training at the undergraduate-/graduate-level to become a data scientist.

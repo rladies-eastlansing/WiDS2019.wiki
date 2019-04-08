@@ -17,12 +17,11 @@ Deadline for poster registration: **April 5, 2019**.
 ## [Confirmed Speakers](https://github.com/rladies-eastlansing/WiDS2019/wiki/Confirmed-Speakers)
 [**Agenda**](https://github.com/rladies-eastlansing/WiDS2019/wiki/Agenda)
 ### Keynotes
-<img align="left" src="https://msutoday.msu.edu/_/img/assets/2008/c-robin-buell.jpg" height=110px>
-<img align="left" src="https://d33wubrfki0l68.cloudfront.net/81279bfb804fd9d905e61628c038c216ab2e6859/f8286/img/blog-images/2017-12-08-rprofile-jenny-bryan/jenny_bryan_lowres.jpg" height=110px>
+<img align="left" src="https://msutoday.msu.edu/_/img/assets/2008/c-robin-buell.jpg" height=125px>
+<img align="left" src="https://d33wubrfki0l68.cloudfront.net/81279bfb804fd9d905e61628c038c216ab2e6859/f8286/img/blog-images/2017-12-08-rprofile-jenny-bryan/jenny_bryan_lowres.jpg" height=125px>
 
 [**Robin Buell**](https://buell-lab.github.io/), Plant Biology, College of Natural Sciences. <br>
-_Two decades of genomics and bioinformatics: A revolution in technologies and culture_
-
+_Two decades of genomics and bioinformatics: A revolution in technologies and culture_ <br>
 [**Jenny Bryan**](https://jennybryan.org), _virtually from_ University of British Columbia, Canada. <br>
 _What They Forgot to Teach You About R!_
 

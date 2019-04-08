@@ -10,7 +10,10 @@ Things that departments/programs can do close the gap; Things trainees can do to
 ***
 
 ## Career Panelists
-Sonja Fritzsche (German Studies), Yue Qi (CHEMS), Ashley Shade (MMG), Angela Wilson (Chemistry).
+* [Sonja Fritzsche](https://github.com/rladies-eastlansing/WiDS2019/wiki/Career-Panel#sonja-fritzsche) (German Studies)
+* [Yue Qi](https://github.com/rladies-eastlansing/WiDS2019/wiki/Career-Panel#yue-qi) (CHEMS)
+* [Ashley Shade](https://github.com/rladies-eastlansing/WiDS2019/wiki/Career-Panel#ashley-shade) (MMG)
+* [Angela Wilson](https://github.com/rladies-eastlansing/WiDS2019/wiki/Career-Panel#angela-wilson) (Chemistry)
 
 ### [Sonja Fritzsche](http://linglang.msu.edu/people/faculty/fritzsche/)
 <img align="left" src="http://linglang.msu.edu/files/6014/8889/1715/Fritzsche_head_shot_2.jpg" height=250px>

@@ -1,3 +1,7 @@
+![](https://drive.google.com/uc?export=view&id=1n4zNuguucXDHFBj9c_YtWu_F9aSgNZw7)
+# 2019 WiDS EL @MSU Career Panel
+Click [here](https://github.com/rladies-eastlansing/WiDS2019/wiki/Agenda) for the WiDSEL2019 Agenda.
+
 ## Panel topics
 ### 1. Training
 Technical and professional training at the undergraduate-/graduate-level to become a data scientist.

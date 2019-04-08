@@ -28,7 +28,7 @@ Deadline for poster registration: **April 5, 2019**.
 - Liz Munch (Computational Mathematics, Science and Engineering)
 - Julie Winkler (Geography)
 
-### Career Panel
+### [Career Panel](https://github.com/rladies-eastlansing/WiDS2019/wiki/Career-Panel)
 - Sonja Fritzsche (German Studies)
 - Yue Qi (Chemical Engineering and Material Science)
 - Ashley Shade (Microbiology and Molecular Genetics)

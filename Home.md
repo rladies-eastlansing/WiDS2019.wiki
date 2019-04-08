@@ -20,22 +20,26 @@ Deadline for poster registration: **April 5, 2019**.
 <img align="left" src="https://msutoday.msu.edu/_/img/assets/2008/c-robin-buell.jpg" height=75px>
 <img align="left" src="https://d33wubrfki0l68.cloudfront.net/81279bfb804fd9d905e61628c038c216ab2e6859/f8286/img/blog-images/2017-12-08-rprofile-jenny-bryan/jenny_bryan_lowres.jpg" height=75px>
 
-[**Robin Buell**](https://buell-lab.github.io/), Plant Biology, College of Natural Sciences.
+[**Robin Buell**](https://buell-lab.github.io/), Plant Biology, College of Natural Sciences. <br>
+_Two decades of genomics and bioinformatics: A revolution in technologies and culture_
 
-[**Jenny Bryan**](https://jennybryan.org), _virtually from_ University of British Columbia, Canada.
+[**Jenny Bryan**](https://jennybryan.org), _virtually from_ University of British Columbia, Canada. <br>
+_What They Forgot to Teach You About R!_
 
 ### Technical Vision Talks
 - Liz Munch (Computational Mathematics, Science and Engineering)
+_Measuring the Shape of Data with Topology_ <br>
 - Julie Winkler (Geography)
+_Unraveling the complex impacts of climate change_
 
-### [Career Panel](https://github.com/rladies-eastlansing/WiDS2019/wiki/Career-Panel)
+## [Career Panel](https://github.com/rladies-eastlansing/WiDS2019/wiki/Career-Panel)
 - Sonja Fritzsche (German Studies)
 - Yue Qi (Chemical Engineering and Material Science)
 - Ashley Shade (Microbiology and Molecular Genetics)
 - Angela Wilson (Chemistry)
 
 ### Lightning Talks & Poster Session
-TBD
+[Selected abstracts & presenters](https://github.com/rladies-eastlansing/WiDS2019/wiki/selected-abstracts)
 
 To present, [register here](https://goo.gl/forms/GWNMyqxkfv2nOvb82) by April 5!
 

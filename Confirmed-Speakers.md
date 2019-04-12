@@ -1,6 +1,13 @@
 ![](https://drive.google.com/uc?export=view&id=1n4zNuguucXDHFBj9c_YtWu_F9aSgNZw7)
 # 2019 WiDS EL @MSU Confirmed Speakers
-Click [here](https://github.com/rladies-eastlansing/WiDS2019/wiki/Agenda) for the WiDSEL2019 Agenda.
+
+### Location
+**Talks & Panel discussions**: NatSci 128 (Keynotes, Technical/Lightning talks, and WiDS Career Panel) <br>
+**Lunch**: NatSci 150 <br>
+**Posters**: NatSci 145 <br>
+
+### [Agenda](https://github.com/rladies-eastlansing/WiDS2019/wiki/Agenda) ([PDF](https://drive.google.com/file/d/1dXA0nIMFkBSBdvXoQHag1DTO3dgM4Jxg/view?usp=sharing))
+
 
 ## Keynote Speakers
 

@@ -8,7 +8,7 @@
 ## Event Details
 - **When?** April 12, 2019, 1130a–5p
 ### Location
-- **Where?** Natural Science Building Rm 128, Michigan State University ([288 Farm Ln, East Lansing, MI 48824](https://maps.msu.edu/interactive/index.php?location=UB8Z))
+- **Where?** Natural Science Building Rm 128, Michigan State University ([288 Farm Ln, East Lansing, MI 48824](https://maps.msu.edu/interactive/index.php?location=UB8Z)) <br>
 **Talks & Panel discussions**: NatSci 128 (Keynotes, Technical/Lightning talks, and WiDS Career Panel) <br>
 **Lunch**: NatSci 150 <br>
 **Posters**: NatSci 145 <br>

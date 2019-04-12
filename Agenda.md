@@ -1,9 +1,12 @@
 ![](https://drive.google.com/uc?export=view&id=1n4zNuguucXDHFBj9c_YtWu_F9aSgNZw7)
 # 2019 WiDS EL @MSU Agenda
 
-The **talks** (keynotes, technical and lightning) and the WiDS career **panel**, will take place in **NS 128**. <br>
-**Lunch** will be in **NS 150**; **Posters** will be in **NS 145**. <br>
+### Location
+**Talks & Panel discussions**: NatSci 128 (Keynotes, Technical/Lightning talks, and WiDS Career Panel) <br>
+**Lunch**: NatSci 150 <br>
+**Posters**: NatSci 145 <br>
 
+### Agenda ([PDF](https://drive.google.com/file/d/1dXA0nIMFkBSBdvXoQHag1DTO3dgM4Jxg/view?usp=sharing))
 Time | Event | [Confirmed Speakers](https://github.com/rladies-eastlansing/WiDS2019/wiki/Confirmed-Speakers)
 ---- | ---- | ----
 11:15 | Doors Open, Registration, Coffee | 

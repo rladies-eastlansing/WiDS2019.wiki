@@ -33,9 +33,9 @@ _Two decades of genomics and bioinformatics: A revolution in technologies and cu
 _What They Forgot to Teach You About R!_
 
 ### Technical Vision Talks
-- Liz Munch (Computational Mathematics, Science and Engineering)
+- Liz Munch (Computational Mathematics, Science and Engineering) <br>
 _Measuring the Shape of Data with Topology_ <br>
-- Julie Winkler (Geography)
+- Julie Winkler (Geography) <br>
 _Unraveling the complex impacts of climate change_
 
 ## [Career Panel](https://github.com/rladies-eastlansing/WiDS2019/wiki/Career-Panel)

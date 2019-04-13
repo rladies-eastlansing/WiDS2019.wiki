@@ -23,6 +23,13 @@ Lightning Talk presenters may elect​ to present a poster in conjunction with t
  
 **NOTE**: If work being submitted has been accepted for publication, please share citation.
 
+> _Here are some lightning talk tips_:
+> 1. Describe your problem and convince your audience right away as to why it’s important & what are the current gaps
+> 2. What is your cool approach?
+> 3. Demonstrate the effectiveness of your approach with one or two clear examples.
+> 4. Conclude with why your work matters!
+> 5. Preferably use more figures/flowcharts in place of full sentences and lots of text.
+
 # Submission Deadline for Posters and Lightning Talks
 Submissions for consideration as lightning talks and posters should use the provided google form and are limited to a maximum of 250 words. Abstracts should be submitted no later than April 1st, midnight EST. Abstracts will be evaluated with respect to their relevance to the WiDS audience and on space availability in the conference program. Abstracts do not receive peer-review feedback. Accepted abstracts will be made available on the conference website prior to the event unless otherwise noted, but they will not be included in the conference proceedings.
 

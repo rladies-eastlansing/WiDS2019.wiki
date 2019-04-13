@@ -5,7 +5,7 @@
 **Lunch**: NatSci 150 <br>
 **Posters**: NatSci 145 <br>
 
-### [Agenda](https://github.com/rladies-eastlansing/WiDS2019/wiki/Agenda) ([PDF](https://drive.google.com/file/d/1dXA0nIMFkBSBdvXoQHag1DTO3dgM4Jxg/view?usp=sharing))
+### [Agenda](https://github.com/rladies-eastlansing/WiDS2019/wiki/Agenda) ([PDF](https://github.com/rladies-eastlansing/WiDS2019/blob/master/2019-WiDSEL-Agenda_cardboard.pdf))
 
 ## Lightning Talks
 ### Anna Yannakopoulos (L&P)

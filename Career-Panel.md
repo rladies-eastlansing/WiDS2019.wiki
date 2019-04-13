@@ -1,6 +1,6 @@
 ![](https://drive.google.com/uc?export=view&id=1n4zNuguucXDHFBj9c_YtWu_F9aSgNZw7)
 # 2019 WiDS EL @MSU Career Panel
-Click [here](https://github.com/rladies-eastlansing/WiDS2019/wiki/Agenda) for the WiDSEL2019 Agenda.
+Click [here](https://github.com/rladies-eastlansing/WiDS2019/wiki/Agenda) for the WiDSEL2019 Agenda ([PDF](https://github.com/rladies-eastlansing/WiDS2019/blob/master/2019-WiDSEL-Agenda_cardboard.pdf)).
 
 ## Panel topics
 ### 1. Training

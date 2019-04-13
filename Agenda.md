@@ -6,7 +6,7 @@
 **Lunch**: NatSci 150 <br>
 **Posters**: NatSci 145 <br>
 
-### Agenda ([PDF](https://drive.google.com/file/d/1dXA0nIMFkBSBdvXoQHag1DTO3dgM4Jxg/view?usp=sharing))
+### Agenda ([PDF](https://github.com/rladies-eastlansing/WiDS2019/blob/master/2019-WiDSEL-Agenda_cardboard.pdf))
 Time | Event | [Confirmed Speakers](https://github.com/rladies-eastlansing/WiDS2019/wiki/Confirmed-Speakers)
 ---- | ---- | ----
 11:15 | Doors Open, Registration, Coffee | 

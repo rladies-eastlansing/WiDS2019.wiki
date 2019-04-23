@@ -1,6 +1,8 @@
 [Home](https://github.com/rladies-eastlansing/WiDS2019/wiki)
 
-[External 🔗 for Registration](https://goo.gl/forms/GWNMyqxkfv2nOvb82)
+[Ext. 🔗 for Event Photos](https://photos.app.goo.gl/nC8GhKvuLs1Qdhnw8)
+
+[Ext. 🔗 for Event Feedback](https://forms.gle/QqjL1RaZGdQLcmpj9)
 
 [Agenda](https://github.com/rladies-eastlansing/WiDS2019/wiki/Agenda)
 
